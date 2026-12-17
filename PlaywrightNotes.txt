@@ -1,0 +1,8 @@
+# When the normal npm does not allow to execute
+npm.cmd init playwright@latest
+
+Node modules - All the playwright related jars
+Test folder contains the spec 
+playwright config file required for 
+
+Javascript allows variable to be stored in let or const
